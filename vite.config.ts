@@ -1,12 +1,8 @@
-import stylexPlugin from "@stylexjs/unplugin";
+import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
-import { defineConfig } from "vitest/config";
+import { defineConfig } from "vite";
 
 export default defineConfig({
-  // oxlint-disable-next-line no-named-as-default-member -- StyleX exposes Vite through its default plugin factory.
-  plugins: [stylexPlugin.vite({ useCSSLayers: true }), react()],
-  test: {
-    environment: "jsdom",
-    setupFiles: ["./src/test/setup.ts"],
-  },
+  plugins: [react(), tailwindcss()],
+  resolve: { tsconfigPaths: true },
 });

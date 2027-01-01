@@ -1,23 +1,18 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-import { BrowserRouter } from "react-router";
 
-import { App } from "./application";
+import { App } from "@/app";
 
-import "@fontsource/open-runde/500.css";
-import "@fontsource/open-runde/600.css";
-import "./index.css";
+import "@/index.css";
 
-const rootElement = document.querySelector("#root");
+const root = document.querySelector("#root");
 
-if (!rootElement) {
-  throw new Error("Root element was not found");
+if (!root) {
+  throw new Error("Missing root element");
 }
 
-createRoot(rootElement).render(
+createRoot(root).render(
   <StrictMode>
-    <BrowserRouter>
-      <App />
-    </BrowserRouter>
+    <App />
   </StrictMode>
 );
