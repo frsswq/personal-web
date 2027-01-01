@@ -9,3 +9,7 @@
 - [iconwerk](https://www.iconwerk.com/)
 - [Benjamin den Boer](https://benjamin.design/)
 - [macOS Icon Gallery](https://www.macosicongallery.com/)
+- [Kashiwa Sato](https://kashiwasato.com/)
+- [Rasmus Andersson](https://rsms.me/)
+- [Industrial Facility](https://www.industrialfacility.co.uk/)
+- [Braun ET66 Calculator](https://collections.vam.ac.uk/item/O1360553/)
