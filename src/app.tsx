@@ -11,7 +11,7 @@ const almanakUrl = "https://almanak.farissaifuddin.com/";
 const currentYear = new Date().getFullYear();
 
 export const App = () => (
-  <div className="flex min-h-svh flex-col px-6 py-8 sm:px-12 sm:py-12 lg:px-20 lg:py-16">
+  <div className="flex h-svh min-h-120 flex-col px-6 py-8 sm:px-12 sm:py-10 lg:px-20 lg:py-12">
     <header className="flex items-start justify-between gap-8">
       <h1 className="text-xl leading-snug font-normal tracking-tight sm:text-2xl sm:leading-snug">
         Faris Saifuddin Wafiq
@@ -33,11 +33,11 @@ export const App = () => (
       </nav>
     </header>
 
-    <main className="flex flex-1 flex-col justify-center py-16">
-      <a aria-label="Open Almanak" href={almanakUrl}>
+    <main className="min-h-0 flex-1 py-8">
+      <a aria-label="Open Almanak" className="block h-full" href={almanakUrl}>
         <img
           alt="Map of Indonesia's provinces. Darker red means a monthly minimum wage buys more rice."
-          className="mx-auto h-auto w-full max-w-[calc(60svh*2177/800)]"
+          className="size-full object-contain"
           height={800}
           src="/almanak-map.svg"
           width={2177}
