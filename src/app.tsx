@@ -1,37 +1,10 @@
-const links = [
-  { href: "https://github.com/frsswq", label: "GitHub" },
-  {
-    href: "https://www.linkedin.com/in/farissaifuddinwafiq",
-    label: "LinkedIn",
-  },
-  { href: "mailto:farissaifuddin.work@gmail.com", label: "Email" },
-];
+import { PageHeader } from "@/page-header";
 
 const almanakUrl = "https://almanak.farissaifuddin.com/";
-const currentYear = new Date().getFullYear();
 
 export const App = () => (
   <div className="flex h-svh min-h-120 flex-col px-6 py-8 sm:px-12 sm:py-10 lg:px-20 lg:py-12">
-    <header className="flex items-start justify-between gap-8">
-      <h1 className="text-xl leading-snug font-normal tracking-tight sm:text-2xl sm:leading-snug">
-        Faris Saifuddin Wafiq
-        <span className="block">{currentYear}</span>
-      </h1>
-      <nav aria-label="Contact">
-        <ul className="text-sm sm:text-base">
-          {links.map(({ href, label }) => (
-            <li key={label}>
-              <a
-                className="text-muted-foreground hover:text-foreground block py-0.5"
-                href={href}
-              >
-                {label}
-              </a>
-            </li>
-          ))}
-        </ul>
-      </nav>
-    </header>
+    <PageHeader page="home" />
 
     <main className="min-h-0 flex-1 py-8">
       <a aria-label="Open Almanak" className="block h-full" href={almanakUrl}>
