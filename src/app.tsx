@@ -14,7 +14,7 @@ export const App = () => (
   <div className="flex min-h-svh flex-col px-6 py-8 sm:px-12 sm:py-12 lg:px-20 lg:py-16">
     <header className="flex items-start justify-between gap-8">
       <h1 className="text-xl leading-snug font-normal tracking-tight sm:text-2xl sm:leading-snug">
-        Faris Saifuddin
+        Faris Saifuddin Wafiq
         <span className="block">{currentYear}</span>
       </h1>
       <nav aria-label="Contact">
