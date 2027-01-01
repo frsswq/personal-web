@@ -1,6 +1,6 @@
 {
   "$schema": "https://ui.shadcn.com/schema.json",
-  "style": "ui-sdk-nova",
+  "style": "ui-sdk-vega",
   "rsc": false,
   "tsx": true,
   "tailwind": {
